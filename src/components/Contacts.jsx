@@ -80,17 +80,23 @@ function Contact() {
               </div>
             </div>
 
-            <div className="flex gap-6 mt-10 text-3xl">
-              <a href="https://github.com/dashboard"
-                target="_blank" rel="noreferrer"
-                className="hover:text-purple-500 transition">
-                <FaGithub />
+            <div className="flex flex-wrap gap-4 mt-10">
+              <a
+                href="https://github.com/dashboard"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-2 border border-purple-500 hover:bg-purple-600 px-5 py-3 rounded-lg font-semibold transition"
+              >
+                <FaGithub className="text-xl" /> GitHub
               </a>
 
-              <a href="https://www.linkedin.com/in/akshay-i-s-779400421/"
-                target="_blank" rel="noreferrer"
-                className="hover:text-purple-500 transition">
-                <FaLinkedin />
+              <a
+                href="https://www.linkedin.com/in/akshay-i-s-779400421/"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-2 border border-purple-500 hover:bg-purple-600 px-5 py-3 rounded-lg font-semibold transition"
+              >
+                <FaLinkedin className="text-xl" /> LinkedIn
               </a>
             </div>
           </div>

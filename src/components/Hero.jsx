@@ -55,12 +55,15 @@ function Hero() {
         {/* Right Content */}
         <div className="flex justify-center">
 
-          <div className="w-70 h-70 md:w-90 md:h-90 rounded-full   bg-gradient-to-br from-purple-900 to-gray-900 flex items-center justify-center shadow-2xl ">
-
-            <span className="text-7xl font-bold text-purple-300">
-              IS
-            </span>
-
+          <div className="relative w-72 h-72 md:w-96 md:h-96 flex items-center justify-center animate-[float_4s_ease-in-out_infinite]">
+            <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-500 via-fuchsia-500 to-indigo-500 opacity-80"></div>
+            <div className="absolute inset-[3px] rounded-[22px] bg-gradient-to-br from-purple-900 to-gray-900 flex items-center justify-center overflow-hidden shadow-2xl">
+              <img
+                src="/profile.png"
+                alt="Akshay I.S"
+                className="w-full h-full object-cover"
+              />
+            </div>
           </div>
 
         </div>

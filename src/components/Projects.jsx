@@ -38,12 +38,12 @@ function Projects() {
         {/* Heading */}
         <div className="text-center mb-16">
           <p className="text-purple-400 uppercase tracking-widest mb-3">
-            My Recent Work
+            Recent Work
           </p>
 
           <h2 className="text-4xl md:text-5xl font-bold">
-            My <span className="text-purple-500">Projects</span>
-          </h2>
+
+Projects          </h2>
 
           <div className="w-20 h-1 bg-purple-500 mx-auto mt-5"></div>
         </div>

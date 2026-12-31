@@ -1,4 +1,3 @@
-
 import { useState } from "react"
 import { FaGithub, FaLinkedin } from "react-icons/fa"
 import { HiMenuAlt3, HiX } from "react-icons/hi"
@@ -16,7 +15,7 @@ function Navbar() {
   ]
 
   return (
-    <nav className="w-full bg-black text-white px-8 md:px-20 py-5">
+    <nav className="mx-4 md:mx-auto md:max-w-6xl rounded-2xl border border-white/10 bg-zinc-950/90 backdrop-blur-md px-6 md:px-10 py-4 text-white shadow-lg shadow-purple-950/10">
 
       <div className="flex justify-between items-center">
 
@@ -66,7 +65,7 @@ function Navbar() {
 
       {/* Mobile Menu */}
       {menuOpen && (
-        <ul className="md:hidden flex flex-col gap-6 mt-6 pb-4 text-gray-300">
+        <ul className="md:hidden flex flex-col gap-6 mt-4 pt-4 border-t border-white/10 text-gray-300">
 
           {navLinks.map((item, index) => (
             <li key={index}>
@@ -81,11 +80,11 @@ function Navbar() {
           ))}
 
           <div className="flex gap-6 text-xl pt-2">
-            <a href="https://github.com/yourusername">
+            <a href="https://github.com/dashboard">
               <FaGithub />
             </a>
 
-            <a href="https://linkedin.com/in/yourusername">
+            <a href="https://www.linkedin.com/in/akshay-i-s-779400421/  ">
               <FaLinkedin />
             </a>
           </div>
